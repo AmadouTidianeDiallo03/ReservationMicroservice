@@ -1,0 +1,44 @@
+{
+  "Routes": [
+    {
+      "DownstreamPathTemplate": "/api/resources",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5002
+        }
+      ],
+      "UpstreamPathTemplate": "/api/resources",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "SwaggerKey": "resources"
+    },
+    {
+      "DownstreamPathTemplate": "/api/resources/{id}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5002
+        }
+      ],
+      "UpstreamPathTemplate": "/api/resources/{id}",
+      "UpstreamHttpMethod": [ "GET" ],
+      "SwaggerKey": "resources"
+    },
+    {
+      "DownstreamPathTemplate": "/api/resources/{id}/availability",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5002
+        }
+      ],
+      "UpstreamPathTemplate": "/api/resources/{id}/availability",
+      "UpstreamHttpMethod": [ "GET" ],
+      "SwaggerKey": "resources"
+    }
+  ]
+}
+
